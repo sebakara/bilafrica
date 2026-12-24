@@ -7,11 +7,11 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        primary: "border border-white/20 bg-navy text-white hover:bg-ink",
-        secondary: "bg-navy text-white hover:bg-ink",
+        primary: "bg-navy text-white hover:bg-ink",
+        secondary: "border border-line bg-white text-body hover:border-navy",
         outline: "border border-line bg-white text-body hover:border-navy",
         ghost: "text-body hover:bg-mist",
-        dark: "border border-white/20 bg-navy text-white hover:bg-ink",
+        dark: "border border-white/30 bg-transparent text-white hover:bg-white/10",
         link: "h-auto justify-start px-0 text-brand underline-offset-4 hover:underline",
       },
       size: {

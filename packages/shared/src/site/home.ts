@@ -1,66 +1,50 @@
 export const principles = [
   {
     title: "Build",
-    statement:
-      "Engineering digital products, platforms and infrastructure designed around real problems.",
+    statement: "Engineering products, platforms and digital infrastructure around real problems.",
   },
   {
     title: "Research",
-    statement:
-      "Exploring technologies, markets and emerging systems through applied research and experimentation.",
+    statement: "Exploring technologies, markets and emerging systems through applied research.",
   },
   {
     title: "Advise",
-    statement:
-      "Helping institutions make informed technology, transformation and policy decisions.",
+    statement: "Helping organisations make informed technology and transformation decisions.",
   },
   {
     title: "Innovate",
-    statement:
-      "Turning ideas, partnerships and emerging technologies into practical opportunities.",
+    statement: "Turning ideas, partnerships and emerging technologies into practical opportunities.",
   },
 ] as const;
 
 export const capabilities = [
   {
-    title: "Technology & Engineering",
-    description:
-      "Digital products, enterprise platforms, integrations and infrastructure designed around a specific operation.",
+    title: "Technology",
+    description: "We design and build digital products, platforms and infrastructure around a specific operational problem.",
     href: "/services/technology",
     icon: "technology",
   },
   {
-    title: "AI & Data",
-    description:
-      "Applied intelligence, analytics and data platforms that sit inside real workflows, with a person accountable for the outcome.",
-    href: "/services/ai-data",
-    icon: "ai",
-  },
-  {
-    title: "Blockchain & Digital Assets",
-    description:
-      "Shared-ledger and digital-asset systems where multiple parties, auditability or settlement justify the architecture.",
-    href: "/services/blockchain",
-    icon: "blockchain",
+    title: "Labs",
+    description: "Applied research, prototypes and experiments that test whether an emerging technology should proceed.",
+    href: "/labs",
+    icon: "labs",
   },
   {
     title: "Advisory",
-    description:
-      "Technology strategy, architecture and due diligence from people who also design and build systems.",
+    description: "Technology and transformation decisions, checked against what can actually be built and operated.",
     href: "/services/advisory",
     icon: "advisory",
   },
   {
     title: "Research & Policy",
-    description:
-      "Evidence-based technology and policy advisory for institutions weighing markets, regulation and implementation.",
+    description: "Evidence for institutions weighing markets, regulation and how a technology should be used.",
     href: "/services/research-policy",
     icon: "research",
   },
   {
-    title: "Innovation Ecosystems",
-    description:
-      "Developer programmes, challenges, training and startup support designed for sponsors and institutional partners.",
+    title: "Ecosystem",
+    description: "Innovation programmes designed and run for sponsors, institutions and partners.",
     href: "/ecosystem",
     icon: "ecosystem",
   },
@@ -72,12 +56,8 @@ export const technologyAreas = [
     description: "Models and agents applied to a defined operational task, with evaluation and human accountability.",
   },
   {
-    title: "Blockchain",
+    title: "Blockchain & Digital Assets",
     description: "Shared records and programmable transactions when a conventional system cannot hold the trust boundary.",
-  },
-  {
-    title: "Fintech",
-    description: "Platforms for payments, financial operations and the integrations institutions already depend on.",
   },
   {
     title: "Digital Identity",
@@ -88,16 +68,20 @@ export const technologyAreas = [
     description: "Shared public digital capabilities such as identity, payments and data exchange.",
   },
   {
+    title: "Fintech",
+    description: "Platforms for payments, financial operations and the integrations institutions already depend on.",
+  },
+  {
+    title: "Data",
+    description: "Pipelines, platforms and analytics that make operational data usable and governable.",
+  },
+  {
     title: "Cloud",
     description: "Architectures that teams can operate, secure and change after the first release.",
   },
   {
     title: "Cybersecurity",
     description: "Security designed into architecture, delivery and the reviews that precede a serious deployment.",
-  },
-  {
-    title: "Data",
-    description: "Pipelines, platforms and analytics that make operational data usable and governable.",
   },
   {
     title: "IoT",
@@ -108,7 +92,11 @@ export const technologyAreas = [
 export const labSteps = [
   {
     title: "Explore",
-    description: "Frame the technical question and the institutional constraint around it.",
+    description: "Frame the technical question and the constraint around it.",
+  },
+  {
+    title: "Research",
+    description: "Study the technology, the evidence and the operating context.",
   },
   {
     title: "Prototype",
@@ -116,11 +104,11 @@ export const labSteps = [
   },
   {
     title: "Validate",
-    description: "Test assumptions with users, operators and the relevant technical criteria.",
+    description: "Test the assumptions with the people who would have to use or run it.",
   },
   {
     title: "Deploy",
-    description: "Transfer what holds up into a product, a pilot or a decision not to proceed.",
+    description: "Carry forward what holds up, or record a clear decision to stop.",
   },
 ] as const;
 
@@ -150,8 +138,8 @@ export const advisoryHighlights = [
 export const researchFormats = [
   "Research Reports",
   "Policy Briefs",
+  "Technology Notes",
   "Industry Analysis",
-  "Technology Assessments",
   "White Papers",
 ] as const;
 

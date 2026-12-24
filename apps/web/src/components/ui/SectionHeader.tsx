@@ -25,7 +25,7 @@ export function SectionHeader({
         {eyebrow ? (
           <p className={cn("eyebrow", dark ? "text-aqua" : "text-brand")}>{eyebrow}</p>
         ) : null}
-        <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+        <h2 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
           {title}
         </h2>
         {description ? (

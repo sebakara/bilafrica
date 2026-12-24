@@ -49,24 +49,19 @@ export function Header() {
     };
   }, [mobileOpen]);
 
-  const itemClass = "inline-flex min-h-11 items-center gap-1 rounded-sm px-2.5 text-sm font-medium text-body hover:text-brand";
+  const itemClass = "underline-shift inline-flex min-h-11 items-center gap-1 px-2.5 text-sm font-medium text-body hover:text-brand";
 
   return (
-    <header
-      className="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur-md"
-      onMouseLeave={() => setMenu(null)}
-    >
-      <Container className="flex h-16 items-center justify-between gap-4 lg:h-[4.5rem]">
+    <header className="sticky top-0 z-50 border-b border-line bg-white" onMouseLeave={() => setMenu(null)}>
+      <div className="h-1 bg-ink" aria-hidden="true" />
+      <Container className="flex h-16 items-center justify-between gap-4">
         <Logo variant="mark" priority name={site.name} />
         <nav aria-label={labels.primaryNav} className="hidden items-center lg:flex">
-          <Link href="/" className={cn(itemClass, pathname === "/" && "text-brand")} aria-current={pathname === "/" ? "page" : undefined}>
-            {labels.home}
-          </Link>
           <div className="relative" onMouseEnter={() => setMenu("work")}>
             <button
               id={`${workId}-button`}
               type="button"
-              className={cn(itemClass, menu === "work" && "text-brand")}
+              className={cn(itemClass, (menu === "work" || pathname.startsWith("/services") || pathname.startsWith("/labs") || pathname.startsWith("/ecosystem")) && "text-brand")}
               aria-expanded={menu === "work"}
               aria-controls={workId}
               onClick={() => setMenu((current) => (current === "work" ? null : "work"))}
@@ -75,6 +70,9 @@ export function Header() {
               <ChevronDown className="size-4" aria-hidden="true" />
             </button>
           </div>
+          <Link href="/products" className={cn(itemClass, pathname.startsWith("/products") && "text-brand")}>
+            {labels.products}
+          </Link>
           <div className="relative" onMouseEnter={() => setMenu("research")}>
             <button
               id={`${researchId}-button`}
@@ -88,13 +86,12 @@ export function Header() {
               <ChevronDown className="size-4" aria-hidden="true" />
             </button>
             {menu === "research" ? (
-              <div id={researchId} className="absolute left-0 top-full z-20 pt-3" role="region" aria-labelledby={`${researchId}-button`}>
-                <ul className="w-80 border border-line bg-paper p-3 shadow-[0_24px_48px_-28px_rgba(23,20,17,0.4)]">
+              <div id={researchId} className="absolute left-0 top-full z-20 hidden pt-3 lg:block" role="region" aria-labelledby={`${researchId}-button`}>
+                <ul className="w-72 border border-line bg-white p-2">
                   {researchMenu.map((item) => (
                     <li key={item.href}>
-                      <Link href={item.href} className="block rounded-sm px-3 py-3 hover:bg-mist">
-                        <span className="block text-sm font-medium">{item.label}</span>
-                        <span className="mt-1 block text-sm text-muted">{item.description}</span>
+                      <Link href={item.href} className="block px-3 py-2.5 text-sm font-medium hover:text-brand">
+                        {item.label}
                       </Link>
                     </li>
                   ))}
@@ -118,7 +115,7 @@ export function Header() {
           </Button>
           <button
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-md border border-line lg:hidden"
+            className="inline-flex size-11 items-center justify-center border border-line lg:hidden"
             aria-expanded={mobileOpen}
             aria-controls={mobileId}
             aria-label={mobileOpen ? labels.closeMenu : labels.openMenu}

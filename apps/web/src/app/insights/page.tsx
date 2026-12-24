@@ -30,13 +30,11 @@ export default function InsightsPage() {
           { label: copy.eyebrow },
         ]}
       />
-      <Container className="py-12">
+      <Container className="py-14 lg:py-20">
         {onlySamples && items && items.length > 0 ? (
-          <p className="max-w-3xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950">
-            {copy.sampleBanner}
-          </p>
+          <p className="max-w-3xl text-sm leading-relaxed text-muted">{copy.sampleBanner}</p>
         ) : null}
-        <nav aria-label={copy.categoriesLabel} className="mt-8 flex flex-wrap gap-2">
+        <nav aria-label={copy.categoriesLabel} className="mt-8 flex flex-wrap gap-x-5 gap-y-2">
           {insightCategories.map((item) => {
             const href = item === "All" ? "/insights" : `/insights?category=${encodeURIComponent(item)}`;
             const selected = item === active;
@@ -45,10 +43,7 @@ export default function InsightsPage() {
                 key={item}
                 href={href}
                 aria-current={selected ? "page" : undefined}
-                className={cn(
-                  "border px-3 py-1.5 text-sm",
-                  selected ? "border-brand bg-brand text-paper" : "border-line bg-paper text-muted hover:border-brand",
-                )}
+                className={cn("text-sm", selected ? "font-semibold text-navy" : "text-muted hover:text-brand")}
               >
                 {item}
               </Link>
@@ -57,15 +52,15 @@ export default function InsightsPage() {
         </nav>
         {error ? <p className="mt-8 text-muted">{copy.loadError}</p> : null}
         {items === null && !error ? <p className="mt-8 text-muted">{copy.loadingList}</p> : null}
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
+        <div className="mt-8">
           {visible.map((insight) => (
             <ArticleCard key={insight.id} insight={insight} />
           ))}
         </div>
         {items && visible.length === 0 ? <p className="mt-8 text-muted">{copy.emptyCategory}</p> : null}
-        <section className="mt-16 border-t border-line pt-10">
+        <section className="mt-16 max-w-2xl border-t border-line pt-10">
           <h2 className="text-2xl font-semibold">{copy.caseStudiesTitle}</h2>
-          <p className="mt-3 max-w-2xl leading-relaxed text-muted">{copy.caseStudiesText}</p>
+          <p className="mt-3 leading-relaxed text-muted">{copy.caseStudiesText}</p>
         </section>
       </Container>
     </>

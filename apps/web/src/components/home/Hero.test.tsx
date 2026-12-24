@@ -13,9 +13,9 @@ describe("homepage hero", () => {
     );
 
     expect(
-      screen.getByRole("heading", { level: 1, name: "Blockchain & Innovation Landscape" }),
+      screen.getByRole("heading", { level: 1, name: "Building technology. Advancing innovation." }),
     ).toBeInTheDocument();
-    expect(screen.getByText("Technology that moves ideas into reality.")).toBeInTheDocument();
+    expect(screen.getByText("Blockchain & Innovation Landscape")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Explore What We Do" })).toHaveAttribute("href", "/services");
     expect(screen.getByRole("link", { name: "Talk to BIL" })).toHaveAttribute("href", "/contact");
     expect(screen.getByText("Build")).toBeInTheDocument();

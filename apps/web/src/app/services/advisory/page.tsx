@@ -15,7 +15,7 @@ export default function AdvisoryPage() {
       description={page.description}
       breadcrumbs={[...page.breadcrumbs]}
       actions={
-        <Button href="/contact" variant="dark" size="lg">
+        <Button href="/contact" size="lg">
           {page.action}
         </Button>
       }

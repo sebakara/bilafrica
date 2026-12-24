@@ -1,23 +1,23 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import type { SiteDocument } from "@bil/shared";
+import { upgradeSiteDocument, type SiteDocument } from "@bil/shared";
 
 const SiteContext = createContext<SiteDocument | null>(null);
 
 export function SiteContentProvider({ children, initial }: { children: ReactNode; initial?: SiteDocument }) {
-  const [content, setContent] = useState<SiteDocument | null>(initial ?? null);
+  const [content, setContent] = useState<SiteDocument | null>(initial ? upgradeSiteDocument(initial) : null);
   const [error, setError] = useState(false);
 
   useEffect(() => {
     if (initial) return;
     let active = true;
 
-    fetch("/api/site")
+    fetch("/api/site", { signal: AbortSignal.timeout(8000) })
       .then((response) => {
         if (!response.ok) throw new Error("Site content is unavailable.");
         return response.json() as Promise<SiteDocument>;
       })
       .then((document) => {
-        if (active) setContent(document);
+        if (active) setContent(upgradeSiteDocument(document));
       })
       .catch(() => {
         if (active) setError(true);

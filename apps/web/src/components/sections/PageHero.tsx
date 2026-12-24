@@ -15,16 +15,15 @@ export function PageHero({
   eyebrow,
   title,
   description,
-  tone = "light",
+  tone = "dark",
   breadcrumbs,
   actions,
 }: PageHeroProps) {
   const dark = tone === "dark";
 
   return (
-    <section className={cn("relative overflow-hidden border-b", dark ? "border-white/10 bg-ink text-white" : "border-line bg-canvas text-body")}>
-      {dark ? <div className="pointer-events-none absolute inset-0 bg-grid-dark" /> : <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-70" />}
-      <Container className="reveal relative py-14 sm:py-16 lg:py-20">
+    <section className={cn("border-b", dark ? "hero-dark border-white/10 bg-ink text-white" : "border-line bg-white text-body")}>
+      <Container className="py-14 sm:py-16 lg:py-20">
         {breadcrumbs ? <Breadcrumbs items={breadcrumbs} tone={tone} /> : null}
         <p className={cn("eyebrow", dark ? "text-aqua" : "text-brand", breadcrumbs && "mt-6")}>{eyebrow}</p>
         <h1 className="mt-3 max-w-4xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">{title}</h1>

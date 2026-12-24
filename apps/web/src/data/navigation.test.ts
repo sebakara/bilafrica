@@ -25,7 +25,7 @@ describe("navigation", () => {
   });
 
   it("includes the critical public paths", () => {
-    for (const path of ["/services", "/labs", "/insights", "/contact", "/about", "/services/blockchain"]) {
+    for (const path of ["/services", "/labs", "/products", "/insights", "/contact", "/about", "/services/blockchain"]) {
       expect(staticRoutes).toContain(path);
     }
   });

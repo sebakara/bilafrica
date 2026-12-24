@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { RouteLoading } from "@/components/layout/RouteLoading";
+import { DocumentMeta } from "@/components/seo/DocumentMeta";
 import { OrganizationJsonLd } from "@/components/seo/OrganizationJsonLd";
 import { SiteContentProvider, useSite } from "@/components/site/SiteContent";
 
@@ -14,7 +14,7 @@ function PublicShell() {
         {chrome.skip}
       </a>
       <Header />
-      <RouteLoading />
+      <DocumentMeta />
       <main id="main" className="flex-1">
         <Outlet />
       </main>

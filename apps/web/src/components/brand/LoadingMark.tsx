@@ -10,7 +10,7 @@ export function LoadingMark() {
         src="/brand/sizes/mark-64.png"
         alt=""
         width={64}
-        height={65}
+        height={64}
         priority
         className="loading-mark h-16 w-auto"
       />

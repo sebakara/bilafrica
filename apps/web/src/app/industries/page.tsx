@@ -15,7 +15,7 @@ export default function IndustriesPage() {
         description={page.description}
         breadcrumbs={[...page.breadcrumbs]}
       />
-      <Section>
+      <Section tone="soft">
         <div className="lg:grid lg:grid-cols-12 lg:gap-12">
           <nav aria-label={page.navLabel} className="mb-10 lg:col-span-3 lg:mb-0">
             <ul className="space-y-2 lg:sticky lg:top-28">
@@ -64,7 +64,7 @@ export default function IndustriesPage() {
           </div>
         </div>
       </Section>
-      <Section tone="mist">
+      <Section tone="white">
         <h2 className="text-2xl font-semibold">{page.audiencesTitle}</h2>
         <ul className="mt-6 flex flex-wrap gap-2">
           {home.audiences.map((audience) => (

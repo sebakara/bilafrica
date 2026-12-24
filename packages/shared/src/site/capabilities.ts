@@ -632,24 +632,24 @@ export const labServices = [
 
 export const labLifecycle = [
   {
-    title: "Observe",
-    description: "Watch the market, the regulation and the operational friction before framing a study.",
+    title: "Explore",
+    description: "Frame the technical question and the constraint around it.",
   },
   {
     title: "Research",
-    description: "Gather evidence and define the question tightly enough to test.",
+    description: "Study the technology, the evidence and the operating context.",
   },
   {
     title: "Prototype",
-    description: "Build the smallest system that can confirm or reject the idea.",
+    description: "Build a narrow system that can be examined, not only described.",
   },
   {
     title: "Validate",
-    description: "Check the result with technical criteria and with the people who would use it.",
+    description: "Test the assumptions with the people who would have to use or run it.",
   },
   {
-    title: "Transfer",
-    description: "Move a valid result into a product, an advisory recommendation, or a decision to stop.",
+    title: "Deploy",
+    description: "Carry forward what holds up, or record a clear decision to stop.",
   },
 ] as const;
 

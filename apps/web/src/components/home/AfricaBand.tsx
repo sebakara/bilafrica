@@ -1,25 +1,23 @@
 import { Section } from "@/components/ui/Section";
+import { AfricaNetwork } from "@/components/graphics/AfricaNetwork";
 import { useSite } from "@/components/site/SiteContent";
 
 export function AfricaBand() {
-  const { home, chrome } = useSite();
+  const { chrome } = useSite();
   const band = chrome.bands.africa;
 
   return (
-    <Section tone="mist">
-      <div className="max-w-3xl">
-        <p className="eyebrow text-brand">{band.eyebrow}</p>
-        <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{band.title}</h2>
-        <p className="mt-4 text-lg leading-relaxed text-muted">{band.description}</p>
+    <Section tone="brand">
+      <div className="grid items-center gap-12 lg:grid-cols-12">
+        <div className="max-w-2xl lg:col-span-8">
+          <p className="text-sm font-medium text-white">{band.eyebrow}</p>
+          <h2 className="mt-3 text-4xl font-semibold tracking-tight text-balance text-white sm:text-5xl">{band.title}</h2>
+          <p className="mt-5 text-lg leading-relaxed text-white">{band.description}</p>
+        </div>
+        <div className="lg:col-span-4">
+          <AfricaNetwork tone="dark" />
+        </div>
       </div>
-      <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {home.africaThemes.map((theme) => (
-          <li key={theme.title} className="border-t border-line pt-4">
-            <h3 className="font-semibold">{theme.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted">{theme.description}</p>
-          </li>
-        ))}
-      </ul>
     </Section>
   );
 }

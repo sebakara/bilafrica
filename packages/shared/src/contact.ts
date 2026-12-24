@@ -1,15 +1,15 @@
 import { z } from "zod";
 
 export const interestAreas = [
-  "Technology Development",
-  "Artificial Intelligence",
+  "Technology",
+  "AI & Data",
   "Blockchain",
   "Research",
   "Advisory",
   "Policy",
   "Innovation Program",
+  "Skilfabric",
   "Partnership",
-  "Training",
   "Other",
 ] as const;
 

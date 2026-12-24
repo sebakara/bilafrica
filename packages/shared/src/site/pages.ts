@@ -25,7 +25,7 @@ export const pages = {
     },
     practicesTitle: "Build. Research. Advise. Innovate.",
     approach: {
-      title: "Our approach",
+      title: "How we work",
       steps: [
         "Understand the institution, the users and the constraint that actually matters.",
         "Examine the evidence, the existing systems and the options that are operable.",
@@ -36,7 +36,7 @@ export const pages = {
     },
     principlesTitle: "Our principles",
     africa: {
-      title: "Africa and global innovation",
+      title: "Africa and global relevance",
       paragraphs: [
         "BIL begins from an African context, including Rwanda and the wider region. The work is aimed at institutions whose partners, standards and markets are also international.",
         "That means taking local operating conditions seriously: payments infrastructure, public digital systems, talent and regulation. It also means refusing a lower technical standard because a project is delivered in an African market.",
@@ -119,7 +119,7 @@ export const pages = {
       },
       {
         title: "What we collect",
-        text: "If you use the contact form, we collect the details you submit: name, organisation, email, optional phone and country, area of interest and message. The research-updates form collects an email address. A hidden field is used to reduce automated spam. We do not ask for payment details or account passwords.",
+        text: "If you use the contact form, we collect the details you submit: name, organisation, email, area of interest and message. The research-updates form collects an email address. A hidden field is used to reduce automated spam. We do not ask for payment details or account passwords.",
       },
       {
         title: "Why we use it",
@@ -180,32 +180,46 @@ export const pages = {
     breadcrumbs: [homeCrumb, { label: "What we do" }],
     pillars: [
       {
-        label: "Build",
-        text: "Technology development and engineering, including AI, data, digital infrastructure and blockchain where it fits.",
+        label: "Technology",
+        text: "We design and build digital products, platforms and infrastructure around a specific operational problem.",
         links: [
-          { label: "Technology", href: "/services/technology" },
-          { label: "AI & Data", href: "/services/ai-data" },
-          { label: "Blockchain & Digital Assets", href: "/services/blockchain" },
+          { label: "Software engineering", href: "/services/technology" },
+          { label: "AI and data", href: "/services/ai-data" },
+          { label: "Blockchain and digital assets", href: "/services/blockchain" },
           { label: "Cybersecurity", href: "/services/cybersecurity" },
         ],
       },
       {
-        label: "Research",
-        text: "Applied R&D in BIL Labs, and evidence for markets, technology and regulation.",
+        label: "Labs",
+        text: "Applied research, prototypes and experiments that test whether an emerging technology should proceed.",
+        links: [{ label: "BIL Labs", href: "/labs" }],
+      },
+      {
+        label: "Advisory",
+        text: "Technology and transformation decisions, checked against what can actually be built and operated.",
         links: [
-          { label: "BIL Labs", href: "/labs" },
-          { label: "Research & Policy", href: "/services/research-policy" },
+          { label: "Technology strategy", href: "/services/advisory#technology-strategy" },
+          { label: "Digital transformation", href: "/services/advisory#digital-transformation" },
+          { label: "Enterprise architecture", href: "/services/advisory#enterprise-architecture" },
+          { label: "Technology due diligence", href: "/services/advisory#due-diligence" },
         ],
       },
       {
-        label: "Advise",
-        text: "Strategy, architecture, transformation and due diligence grounded in delivery experience.",
-        links: [{ label: "Advisory", href: "/services/advisory" }],
+        label: "Research & Policy",
+        text: "Evidence for institutions weighing markets, regulation and how a technology should be used.",
+        links: [
+          { label: "Research and policy", href: "/services/research-policy" },
+          { label: "Market intelligence", href: "/services/research-policy#market-intelligence" },
+        ],
       },
       {
-        label: "Innovate",
-        text: "Programmes for developers, startups, universities and corporate partners. These are designed and operated for sponsors.",
-        links: [{ label: "Ecosystem", href: "/ecosystem" }],
+        label: "Ecosystem",
+        text: "Innovation programmes designed and run for sponsors, institutions and partners.",
+        links: [
+          { label: "Innovation programmes", href: "/ecosystem" },
+          { label: "Developer ecosystems", href: "/ecosystem#developers" },
+          { label: "Training and workshops", href: "/ecosystem#training" },
+        ],
       },
     ],
     engagementsEyebrow: "Engagements",
@@ -279,7 +293,7 @@ export const pages = {
     intro: "Evidence-based technology and policy advisory.",
     featuredTitle: "Featured research",
     featuredSample:
-      "BIL has not released institutional reports on this site yet. The cards show the format future publications will use. They are samples, not BIL publications, and they do not cite fabricated findings.",
+      "BIL has not released institutional reports on this site yet. The notes below show the format future publications will use. They are samples, not BIL publications, and they do not cite fabricated findings.",
     featuredPublished: "Featured writing from the insights archive. Sample pieces stay labelled.",
   },
   cybersecurity: {
@@ -326,6 +340,22 @@ export const pages = {
       description: "Tell us who the programme is for, who is funding it, and what should be true when it ends.",
       primaryLabel: "Work With BIL",
     },
+  },
+  products: {
+    eyebrow: "Products",
+    title: "Products by BIL",
+    description: "Software BIL builds and operates. The first product is Skilfabric.",
+    breadcrumbs: [homeCrumb, { label: "Products" }],
+    name: "Skilfabric",
+    relation: "A product of Blockchain & Innovation Landscape.",
+    summary:
+      "Skills and career infrastructure connecting learning, assessment, skill verification, portfolios, career guidance and employment opportunities.",
+    action: "Explore Skilfabric",
+    href: "https://skilfabric.com",
+    challenge: "Learning, assessment, skill records and employment pathways are often handled as separate steps.",
+    approach: "Skilfabric connects those steps: learning, assessment, skill verification, portfolios, career guidance and employment opportunities.",
+    technology: "The product is published at skilfabric.com. A technical case study will be added when it can be described in public.",
+    outcome: "Skilfabric is available at skilfabric.com. No client results are claimed here.",
   },
   industries: {
     eyebrow: "Industries",

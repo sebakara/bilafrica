@@ -8,7 +8,7 @@ const valid = {
   email: "amina@example.com",
   phone: "",
   country: "Rwanda",
-  interest: "Technology Development",
+  interest: "Technology",
   message: "We need an architecture review before replacing a registry platform.",
 };
 
@@ -35,7 +35,7 @@ describe("contact validation", () => {
 
   it("rejects an unknown area of interest", () => {
     expect(isListedInterest("Cryptocurrency trading", interestAreas)).toBe(false);
-    expect(isListedInterest("Technology Development", interestAreas)).toBe(true);
+    expect(isListedInterest("Technology", interestAreas)).toBe(true);
     expect(contactSchema.safeParse({ ...valid, interest: "" }).success).toBe(false);
   });
 });

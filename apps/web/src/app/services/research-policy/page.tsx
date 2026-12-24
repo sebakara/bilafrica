@@ -20,13 +20,13 @@ export default function ResearchPolicyPage() {
       description={page.description}
       breadcrumbs={[...page.breadcrumbs]}
       actions={
-        <Button href="/contact" variant="dark" size="lg">
+        <Button href="/contact" size="lg">
           {page.action}
         </Button>
       }
       ctaLabel={page.ctaLabel}
     >
-      <Section>
+      <Section tone="tealsoft">
         <p className="max-w-3xl text-lg leading-relaxed text-muted">{page.intro}</p>
         <div className="mt-14">
           <OfferingGroups groups={[...capabilities.researchGroups]} />
@@ -38,7 +38,7 @@ export default function ResearchPolicyPage() {
             title: page.featuredTitle,
             description: onlySamples ? page.featuredSample : page.featuredPublished,
             children: (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div>
                 {samples?.map((insight) => (
                   <ResearchCard key={insight.id} insight={insight} />
                 ))}

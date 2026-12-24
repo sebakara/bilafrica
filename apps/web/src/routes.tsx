@@ -10,6 +10,7 @@ import AdvisoryPage from "@/app/services/advisory/page";
 import ResearchPolicyPage from "@/app/services/research-policy/page";
 import CybersecurityPage from "@/app/services/cybersecurity/page";
 import LabsPage from "@/app/labs/page";
+import ProductsPage from "@/app/products/page";
 import EcosystemPage from "@/app/ecosystem/page";
 import IndustriesPage from "@/app/industries/page";
 import InsightsPage from "@/app/insights/page";
@@ -61,6 +62,7 @@ export const router = createBrowserRouter([
       { path: "services/research-policy", element: <ResearchPolicyPage /> },
       { path: "services/cybersecurity", element: <CybersecurityPage /> },
       { path: "labs", element: <LabsPage /> },
+      { path: "products", element: <ProductsPage /> },
       { path: "ecosystem", element: <EcosystemPage /> },
       { path: "industries", element: <IndustriesPage /> },
       { path: "insights", element: <InsightsPage /> },

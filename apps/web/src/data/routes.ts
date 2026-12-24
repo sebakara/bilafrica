@@ -9,6 +9,7 @@ export const staticRoutes = [
   "/services/research-policy",
   "/services/cybersecurity",
   "/labs",
+  "/products",
   "/ecosystem",
   "/industries",
   "/insights",

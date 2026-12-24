@@ -148,17 +148,14 @@ export const footerNavigation = {
   ],
   capabilities: [
     { label: "Technology", href: "/services/technology" },
-    { label: "AI & Data", href: "/services/ai-data" },
-    { label: "Blockchain", href: "/services/blockchain" },
-    { label: "Advisory", href: "/services/advisory" },
-    { label: "Research", href: "/services/research-policy" },
     { label: "Labs", href: "/labs" },
+    { label: "Advisory", href: "/services/advisory" },
+    { label: "Research & Policy", href: "/services/research-policy" },
     { label: "Ecosystem", href: "/ecosystem" },
+    { label: "Products", href: "/products" },
   ],
   resources: [
     { label: "Insights", href: "/insights" },
-    { label: "Research", href: "/services/research-policy" },
-    { label: "Policy", href: "/services/research-policy#policy-analysis" },
     { label: "Industries", href: "/industries" },
   ],
   legal: [

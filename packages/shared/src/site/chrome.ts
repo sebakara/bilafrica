@@ -7,6 +7,7 @@ export const chrome = {
   header: {
     home: "Home",
     work: "What We Do",
+    products: "Products",
     research: "Research & Labs",
     industries: "Industries",
     insights: "Insights",
@@ -31,7 +32,9 @@ export const chrome = {
     profilesText: "LinkedIn, X and GitHub profiles will be linked when they are published.",
   },
   hero: {
-    line: "Technology that moves ideas into reality.",
+    line: "Building technology. Advancing innovation.",
+    description:
+      "Blockchain & Innovation Landscape is an emerging-technology company building digital solutions, conducting applied research, advising institutions, and developing innovation ecosystems.",
     primaryLabel: "Explore What We Do",
     primaryHref: "/services",
     secondaryLabel: "Talk to BIL",
@@ -40,7 +43,7 @@ export const chrome = {
   cta: {
     title: "Have a problem worth solving?",
     description:
-      "Whether you are building a new digital platform, exploring emerging technology, conducting research, or developing an innovation program, BIL can help move the idea forward.",
+      "Whether you are building a digital platform, exploring emerging technology, commissioning research or developing an innovation programme, BIL can help move the idea forward.",
     primaryLabel: "Start a Conversation",
     primaryHref: "/contact",
   },
@@ -61,34 +64,41 @@ export const chrome = {
   },
   bands: {
     principles: {
-      eyebrow: "How the work fits together",
+      eyebrow: "Build. Research. Advise. Innovate.",
       title: "Four practices. One company.",
-      description:
-        "Most firms specialise in engineering, research, advisory or ecosystem programmes. BIL is organised so these practices inform one another.",
-      closing:
-        "Research informs advisory. Advisory identifies problems worth solving. Engineering turns decisions into working systems. Innovation programmes create room for new partnerships and talent.",
+      description: "Research informs the engineering and the advice. The work stays tied to a problem that can be built, studied or decided.",
+      closing: "",
     },
     capabilities: {
       eyebrow: "What we do",
-      title: "Capabilities that reinforce each other.",
+      title: "Five capabilities.",
+      description: "Detailed services sit on the pages behind each capability. The homepage stays at that level.",
+      action: "See What We Do",
+    },
+    products: {
+      eyebrow: "Products by BIL",
+      title: "Skilfabric",
       description:
-        "Commercial technology development sits at the centre. Research, advisory and ecosystem work make that delivery more precise.",
-      action: "Explore Our Capabilities",
+        "Skills and career infrastructure connecting learning, assessment, skill verification, portfolios, career guidance and employment opportunities.",
+      relation: "A product of Blockchain & Innovation Landscape.",
+      action: "Explore Skilfabric",
+      href: "https://skilfabric.com",
     },
     technology: {
       eyebrow: "Technology",
-      title: "We build beyond the buzzwords.",
+      title: "We start with the problem, not the technology.",
       description:
-        "BIL selects technology according to the problem, the institutions involved and the constraints of operating the result. A model, a ledger or a cloud platform is a means. It is not a starting point.",
+        "BIL selects technologies according to the problem being solved, the operating environment, and the value they can realistically create.",
       actionLabel: "Explore Technology",
       actionHref: "/services/technology",
-      footer: "We start with the problem, not the technology.",
+      footer: "Blockchain where it creates real value.",
+      blockchain:
+        "A ledger is considered when trust boundaries, several parties, transparency, auditability, ownership, programmability, settlement or a real need for decentralisation justify it.",
     },
     labs: {
       eyebrow: "BIL Labs",
       title: "Where emerging technologies become practical systems.",
-      description:
-        "Labs is the applied research arm of the company. It studies a question, builds a prototype and decides what should become a product, a recommendation or a stopped experiment.",
+      description: "BIL Labs explores emerging technologies through applied research, prototypes and experimentation.",
       action: "Explore BIL Labs",
     },
     advisory: {
@@ -102,8 +112,7 @@ export const chrome = {
     research: {
       eyebrow: "Research & Policy",
       title: "Research that informs technology decisions.",
-      description:
-        "Evidence-based technology and policy advisory. These are the formats BIL will publish. Released reports will be listed here. Sample writing lives in Insights.",
+      description: "Evidence-based technology and policy work. Released publications will be listed here. Sample writing stays marked in Insights.",
       actionLabel: "Read Our Approach",
       actionHref: "/services/research-policy",
       footerLead: "Illustrative samples are marked as such in",
@@ -124,10 +133,15 @@ export const chrome = {
         "We work with organisations across government, finance, industry, research and the wider innovation community. The list below is a field of practice, not a client roster.",
     },
     africa: {
-      eyebrow: "Africa and the world",
-      title: "Building for Africa. Thinking globally.",
+      eyebrow: "Africa",
+      title: "Rooted in Africa. Built for global relevance.",
       description:
-        "BIL is rooted in African markets, including Rwanda and the wider region, and is built for work that also has to meet international partners and standards. The opportunity is practical: institutions modernising services, firms building financial and data infrastructure, and research communities shaping how emerging technology is governed and deployed.",
+        "The work is practical: digital infrastructure, financial inclusion, digital identity, fintech, public-sector systems, skills, and careful use of AI and other emerging technology.",
+    },
+    selectedWork: {
+      eyebrow: "Selected work",
+      title: "Work that can be shown in public.",
+      description: "Only products and projects that can be referenced publicly are listed. Nothing here is a fabricated client result.",
     },
     insights: {
       eyebrow: "Insights",
@@ -135,7 +149,7 @@ export const chrome = {
       sampleDescription:
         "Research, articles, perspectives and reports will be published here. Until then, the archive shows clearly marked samples of the format.",
       publishedDescription: "Research, articles, perspectives and reports.",
-      action: "View Insights",
+      action: "View All Insights",
       error: "Insights could not be loaded from the database.",
     },
   },
@@ -173,7 +187,7 @@ export const chrome = {
   },
   forms: {
     website: "Website",
-    fullName: "Full name",
+    fullName: "Name",
     organisation: "Organisation",
     email: "Email",
     phone: "Phone",

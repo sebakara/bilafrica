@@ -35,6 +35,7 @@ const pageNames: Record<string, string> = {
   cybersecurity: "Cybersecurity",
   labs: "Labs",
   ecosystem: "Ecosystem",
+  products: "Products",
   industries: "Industries",
 };
 
@@ -53,6 +54,7 @@ const pageHrefs: Record<string, string> = {
   cybersecurity: "/services/cybersecurity",
   labs: "/labs",
   ecosystem: "/ecosystem",
+  products: "/products",
   industries: "/industries",
 };
 
@@ -98,12 +100,13 @@ export function contentOutline(document: SiteDocument): ContentGroup[] {
         screen("hero", "Hero", [{ path: ["chrome", "hero"] }], { href: "/" }),
         screen("principles", "Principles", [
           { label: "Heading", path: ["chrome", "bands", "principles"] },
-          { label: "Cards", path: ["home", "principles"] },
+          { label: "Principles", path: ["home", "principles"] },
         ]),
-        screen("home-capabilities", "Capability cards", [
+        screen("home-capabilities", "What we do", [
           { label: "Heading", path: ["chrome", "bands", "capabilities"] },
-          { label: "Cards", path: ["home", "capabilities"] },
+          { label: "Capabilities", path: ["home", "capabilities"] },
         ]),
+        screen("home-products", "Products", [{ path: ["chrome", "bands", "products"] }], { href: "/products" }),
         screen("home-technology", "Technology", [
           { label: "Heading", path: ["chrome", "bands", "technology"] },
           { label: "Areas", path: ["home", "technologyAreas"] },
@@ -112,26 +115,13 @@ export function contentOutline(document: SiteDocument): ContentGroup[] {
           { label: "Heading", path: ["chrome", "bands", "labs"] },
           { label: "Steps", path: ["home", "labSteps"] },
         ]),
-        screen("home-advisory", "Advisory", [
-          { label: "Heading", path: ["chrome", "bands", "advisory"] },
-          { label: "Highlights", path: ["home", "advisoryHighlights"] },
-        ]),
         screen("home-research", "Research", [
           { label: "Heading", path: ["chrome", "bands", "research"] },
           { label: "Formats", path: ["home", "researchFormats"] },
         ]),
-        screen("home-innovation", "Innovation", [
-          { label: "Heading", path: ["chrome", "bands", "innovation"] },
-          { label: "Programmes", path: ["capabilities", "ecosystemPrograms"] },
-        ]),
-        screen("home-industries", "Industries band", [
-          { label: "Heading", path: ["chrome", "bands", "industries"] },
-          { label: "Audiences", path: ["home", "audiences"] },
-        ]),
-        screen("home-africa", "Africa", [
-          { label: "Heading", path: ["chrome", "bands", "africa"] },
-          { label: "Themes", path: ["home", "africaThemes"] },
-        ]),
+        screen("home-selected-work", "Selected work", [{ path: ["chrome", "bands", "selectedWork"] }]),
+        screen("home-industries", "Industries band", [{ path: ["chrome", "bands", "industries"] }]),
+        screen("home-africa", "Africa", [{ path: ["chrome", "bands", "africa"] }]),
         screen("home-insights", "Insights band", [{ path: ["chrome", "bands", "insights"] }]),
         screen("home-cta", "Closing prompt", [{ path: ["chrome", "cta"] }]),
       ],

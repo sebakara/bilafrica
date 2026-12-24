@@ -25,18 +25,17 @@ export function CTASection({
   const href = primaryHref ?? chrome.cta.primaryHref;
   const label = primaryLabel ?? chrome.cta.primaryLabel;
   return (
-    <section className="relative overflow-hidden bg-navy text-white">
-      <div className="pointer-events-none absolute inset-0 bg-grid-dark" />
-      <Container className="relative py-16 sm:py-20">
-        <div className="reveal max-w-3xl">
-          <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{heading}</h2>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-foam">{text}</p>
+    <section className="bg-teal text-white">
+      <Container className="py-14 sm:py-16 lg:py-20">
+        <div className="max-w-3xl">
+          <h2 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">{heading}</h2>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white">{text}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href={href} variant="dark">
+            <Button href={href} className="bg-white text-teal hover:bg-tealsoft">
               {label}
             </Button>
             {secondaryHref && secondaryLabel ? (
-              <Button href={secondaryHref} variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white/10">
+              <Button href={secondaryHref} variant="outline" className="border-white/40 bg-transparent text-white hover:bg-white/10">
                 {secondaryLabel}
               </Button>
             ) : null}

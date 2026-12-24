@@ -10,3 +10,4 @@ export * from "./site/chrome";
 export * from "./site/pages";
 export * from "./site/document";
 export * from "./site/validate";
+export * from "./site/merge";

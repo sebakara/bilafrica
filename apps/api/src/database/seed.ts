@@ -1,4 +1,4 @@
-import { insights as seedInsights, siteDocument } from "@bil/shared";
+import { insights as seedInsights, siteDocument, siteDocumentNeedsUpgrade, upgradeSiteDocument } from "@bil/shared";
 import type { Knex } from "knex";
 
 export async function seedInsightsIfEmpty(database: Knex) {
@@ -27,7 +27,15 @@ export async function seedInsightsIfEmpty(database: Knex) {
 
 export async function seedSiteContent(database: Knex) {
   const existing = await database("site_documents").where({ key: "public" }).first();
-  if (existing) return;
+  if (!existing) {
+    await database("site_documents").insert({ key: "public", body: JSON.stringify(siteDocument) });
+    return;
+  }
 
-  await database("site_documents").insert({ key: "public", body: JSON.stringify(siteDocument) });
+  const current = typeof existing.body === "string" ? JSON.parse(existing.body) : existing.body;
+  if (!siteDocumentNeedsUpgrade(current)) return;
+
+  await database("site_documents")
+    .where({ key: "public" })
+    .update({ body: JSON.stringify(upgradeSiteDocument(current)), updated_at: database.fn.now() });
 }

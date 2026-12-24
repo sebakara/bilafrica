@@ -4,12 +4,12 @@ import { cn } from "@/lib/utils";
 
 const assets = {
   full: {
-    light: { src: "/brand/logo-light.png", width: 989, height: 912 },
-    dark: { src: "/brand/logo-dark.png", width: 989, height: 912 },
+    light: { src: "/brand/logo-light.png", width: 848, height: 549 },
+    dark: { src: "/brand/logo-dark.png", width: 848, height: 549 },
   },
   mark: {
-    light: { src: "/brand/logo-mark-light.png", width: 614, height: 627 },
-    dark: { src: "/brand/logo-mark-dark.png", width: 614, height: 627 },
+    light: { src: "/brand/logo-mark-light.png", width: 340, height: 335 },
+    dark: { src: "/brand/logo-mark-dark.png", width: 340, height: 335 },
   },
 } as const;
 

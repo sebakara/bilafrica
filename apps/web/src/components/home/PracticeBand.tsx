@@ -22,7 +22,7 @@ export function PracticeBand({
   footer,
 }: PracticeBandProps) {
   return (
-    <Section tone="canvas" className="border-t border-line">
+    <Section tone="soft" className="border-t border-line">
       <SectionHeader
         eyebrow={eyebrow}
         title={title}

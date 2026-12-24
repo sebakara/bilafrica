@@ -124,27 +124,6 @@ export function ContactForm() {
             aria-describedby={errors?.email ? "email-error" : undefined}
           />
         </Field>
-        <Field id="phone" label={labels.phone} optional optionalLabel={labels.optional} error={errors?.phone}>
-          <input
-            id="phone"
-            name="phone"
-            type="tel"
-            autoComplete="tel"
-            className={fieldClass}
-            aria-invalid={Boolean(errors?.phone) || undefined}
-            aria-describedby={errors?.phone ? "phone-error" : undefined}
-          />
-        </Field>
-        <Field id="country" label={labels.country} optional optionalLabel={labels.optional} error={errors?.country}>
-          <input
-            id="country"
-            name="country"
-            autoComplete="country-name"
-            className={fieldClass}
-            aria-invalid={Boolean(errors?.country) || undefined}
-            aria-describedby={errors?.country ? "country-error" : undefined}
-          />
-        </Field>
         <Field id="interest" label={labels.interest} optionalLabel={labels.optional} error={errors?.interest}>
           <select
             id="interest"

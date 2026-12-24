@@ -1,6 +1,7 @@
 import { CTASection } from "@/components/sections/CTASection";
 import { PageHero } from "@/components/sections/PageHero";
 import { DetailBand } from "@/components/services/DetailBand";
+import { LabsLifecycle } from "@/components/graphics/LabsLifecycle";
 import { Button } from "@/components/ui/Button";
 import { Section } from "@/components/ui/Section";
 import { useSite } from "@/components/site/SiteContent";
@@ -12,13 +13,12 @@ export default function LabsPage() {
   return (
     <>
       <PageHero
-        tone="dark"
         eyebrow={page.eyebrow}
         title={page.title}
         description={page.description}
         breadcrumbs={[...page.breadcrumbs]}
         actions={
-          <Button href="/contact" variant="dark" size="lg">
+          <Button href="/contact" size="lg">
             {page.action}
           </Button>
         }
@@ -30,17 +30,16 @@ export default function LabsPage() {
           ))}
         </div>
       </Section>
+      <Section tone="dark">
+        <h2 className="text-3xl font-semibold tracking-tight">{page.lifecycleTitle}</h2>
+        <div className="mt-10">
+          <LabsLifecycle steps={capabilities.labLifecycle} />
+        </div>
+      </Section>
       <DetailBand
         id="domains"
         groups={[
           { title: page.domainsTitle, items: [...capabilities.labDomains] },
-          {
-            title: page.lifecycleTitle,
-            items: capabilities.labLifecycle.map((step, index) => ({
-              title: `${String(index + 1).padStart(2, "0")} ${step.title}`,
-              description: step.description,
-            })),
-          },
           { title: page.servicesTitle, items: capabilities.labServices.map((title) => ({ title })) },
         ]}
       />

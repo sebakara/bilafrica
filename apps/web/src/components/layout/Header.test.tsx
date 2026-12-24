@@ -19,6 +19,8 @@ describe("responsive navigation", () => {
     expect(screen.getByRole("navigation", { name: "Mobile" })).toBeInTheDocument();
 
     const primary = screen.getByRole("navigation", { name: "Primary" });
+    expect(within(primary).queryByRole("link", { name: "Home" })).not.toBeInTheDocument();
+    expect(within(primary).getByRole("link", { name: "Products" })).toHaveAttribute("href", "/products");
     fireEvent.click(within(primary).getByRole("button", { name: "What We Do" }));
     expect(screen.getByRole("link", { name: /Software Engineering/ })).toHaveAttribute(
       "href",
