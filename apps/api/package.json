@@ -12,7 +12,7 @@
   "dependencies": {
     "@bil/shared": "workspace:*",
     "knex": "^3.3.0",
-    "mysql2": "^3.15.3",
+    "mysql2": "^3.27.0",
     "next": "16.4.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
