@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 export function OrbitalField({ className }: { className?: string }) {
   return (
     <div className={cn("relative mx-auto aspect-square w-full max-w-[460px]", className)} aria-hidden="true">
-      <svg viewBox="-28 0 476 420" className="h-full w-full">
+      <svg viewBox="-28 0 500 420" className="h-full w-full">
         <circle cx="210" cy="210" r="168" fill="#0B2347" />
         <circle cx="210" cy="210" r="156" fill="none" stroke="#22D3EE" strokeOpacity="0.35" />
         <circle cx="210" cy="210" r="118" fill="none" stroke="#155EEF" strokeOpacity="0.55" />
@@ -30,7 +30,7 @@ export function OrbitalField({ className }: { className?: string }) {
         <text x="210" y="36" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontFamily="Manrope, sans-serif" fontWeight="600">
           Build
         </text>
-        <text x="372" y="214" textAnchor="end" fill="#FFFFFF" fontSize="13" fontFamily="Manrope, sans-serif" fontWeight="600">
+        <text x="384" y="214" textAnchor="start" fill="#FFFFFF" fontSize="13" fontFamily="Manrope, sans-serif" fontWeight="600">
           Research
         </text>
         <text x="210" y="404" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontFamily="Manrope, sans-serif" fontWeight="600">

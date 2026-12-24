@@ -1,6 +1,6 @@
-import { Outlet } from "react-router-dom";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { PageTransition } from "@/components/layout/PageTransition";
 import { DocumentMeta } from "@/components/seo/DocumentMeta";
 import { OrganizationJsonLd } from "@/components/seo/OrganizationJsonLd";
 import { SiteContentProvider, useSite } from "@/components/site/SiteContent";
@@ -16,7 +16,7 @@ function PublicShell() {
       <Header />
       <DocumentMeta />
       <main id="main" className="flex-1">
-        <Outlet />
+        <PageTransition />
       </main>
       <Footer />
       <OrganizationJsonLd />

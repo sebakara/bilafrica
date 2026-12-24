@@ -10,7 +10,7 @@ import NotFound from "@/app/not-found";
 
 function Blocks({ blocks }: { blocks: ContentBlock[] }) {
   return (
-    <div className="mt-10 max-w-3xl space-y-5 text-base leading-relaxed text-body">
+    <div className="mt-10 space-y-5 px-6 text-base leading-relaxed text-body sm:px-8">
       {blocks.map((block, index) => {
         if (block.type === "heading") {
           return (
@@ -68,12 +68,12 @@ export default function InsightPage() {
         <ArticleHeader insight={insight} />
       </div>
       {insight.sample ? (
-        <p className="mt-8 max-w-3xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950">
+        <p className="mt-8 border border-amber-200 bg-amber-50 px-6 py-3 text-sm text-amber-950 sm:px-8">
           {copy.sampleNotice}
         </p>
       ) : null}
       <Blocks blocks={insight.content} />
-      <p className="mt-10 text-sm text-muted">{copy.attachmentNote}</p>
+      <p className="mt-10 px-6 text-sm text-muted sm:px-8">{copy.attachmentNote}</p>
       {related.length > 0 ? (
         <section className="mt-16 border-t border-line pt-10">
           <h2 className="text-2xl font-semibold">{copy.related}</h2>

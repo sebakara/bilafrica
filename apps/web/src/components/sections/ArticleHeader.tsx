@@ -7,7 +7,7 @@ export function ArticleHeader({ insight }: { insight: Insight }) {
   const labels = chrome.insights;
 
   return (
-    <header className="max-w-3xl rounded-lg bg-soft p-6 sm:p-8">
+    <header className="rounded-lg bg-soft p-6 sm:p-8">
       <div className="flex flex-wrap gap-2">
         <Badge>{labels.kindLabels[insight.kind]}</Badge>
         <Badge>{insight.category}</Badge>
