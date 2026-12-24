@@ -1,3 +1,4 @@
+import { brandAsset } from "@/components/brand/brandAssets";
 import Image from "@/components/ui/Image";
 import { useSite } from "@/components/site/SiteContent";
 
@@ -7,7 +8,7 @@ export function LoadingMark() {
   return (
     <div className="flex flex-col items-center justify-center gap-4" role="status" aria-live="polite">
       <Image
-        src="/brand/sizes/mark-64.png"
+        src={brandAsset("/brand/sizes/mark-64.png")}
         alt=""
         width={64}
         height={64}

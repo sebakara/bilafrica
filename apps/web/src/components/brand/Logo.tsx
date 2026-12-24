@@ -1,3 +1,4 @@
+import { brandAsset } from "@/components/brand/brandAssets";
 import Image from "@/components/ui/Image";
 import Link from "@/components/ui/AppLink";
 import { cn } from "@/lib/utils";
@@ -34,7 +35,7 @@ export function Logo({
   const asset = assets[variant][theme];
   const image = (
     <Image
-      src={asset.src}
+      src={brandAsset(asset.src)}
       alt={linked ? "" : name}
       width={asset.width}
       height={asset.height}
